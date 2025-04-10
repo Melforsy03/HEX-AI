@@ -2,6 +2,8 @@
 import time
 from player import Player, HexBoard
 
+import utils.transport
+import utils.session
 def mostrar_tablero(tablero):
     for fila in tablero.tablero:
         print(' '.join(str(celda) for celda in fila))
